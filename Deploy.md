@@ -1,14 +1,30 @@
-# herokuのリポジトリ
+# Herokuリポジトリにプッシュ
+## herokuのリポジトリ
 ```https://git.heroku.com/apex-legends-report-jp.git```
 
-# githubのリポジトリ
+## githubのリポジトリ
 ```https://github.com/yamaguchi-milkcocholate/ApexLegendsReportJP.git```
 
-# コマンド
+## コマンド
 ```console
 git remote -v
 # origin https://github.com/yamaguchi-milkcocholate/ApexLegendsReportJP.git
 
 git remote add heroku-deploy https://git.heroku.com/apex-legends-report-jp.git
 git push heroku-deploy master
+```
+
+# Herokuをデプロイ
+## ソースに$DATABASE_URLがあることを確認
+```config/database.php```
+
+## herokuからPostgresqlを作成
+```
+heroku addons:create heroku-postgresql:hobby-dev
+```
+
+## コマンド
+```
+heroku run php artisan migrate
+
 ```
