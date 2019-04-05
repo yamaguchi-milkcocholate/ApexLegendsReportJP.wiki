@@ -23,8 +23,16 @@ git push heroku-deploy master
 heroku addons:create heroku-postgresql:hobby-dev
 ```
 
-## コマンド
+## herokuに入って
 ```
-heroku run php artisan migrate
+heroku run bash -a apex-legends-report-jp
 
+# マイグレーション
+php artisan migrate
+
+# javaのパスを通す
+export JAVA_HOME=/app/jdk1.8.0_201/bin
+export PATH="$PATH:$JAVA_HOME"
 ```
+
+
