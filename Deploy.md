@@ -29,13 +29,6 @@ heroku run bash -a apex-legends-report-jp
 
 # マイグレーション
 php artisan migrate
-
-# javaのパスを通す
-export JAVA_HOME=/app/jdk1.8.0_201/bin
-export PATH="$PATH:$JAVA_HOME"
-
-# ポートを確認
-ss -antu
 ```
 
 
